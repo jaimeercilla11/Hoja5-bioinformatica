@@ -10,6 +10,21 @@ El cuaderno `hoja5.ipynb` trabaja con árboles filogenéticos y secuencias de ci
 
 Las secuencias de entrada están en `datos/`. Los alineamientos de `resultados/` están versionados para poder consultarlos sin instalar MUSCLE.
 
+## Secuencias
+
+Las 8 secuencias de citocromo c de `datos/citocromo_c.fasta` proceden de UniProt:
+
+| Especie | Acceso |
+|---|---|
+| Humano (*Homo sapiens*) | P99999 |
+| Chimpancé (*Pan troglodytes*) | P99998 |
+| Perro (*Canis lupus familiaris*) | P00011 |
+| Ratón (*Mus musculus*) | P62897 |
+| Pollo (*Gallus gallus*) | P67881 |
+| Rana (*Xenopus laevis*) | Q6NTN0 |
+| Atún (*Katsuwonus pelamis*) | P00025 |
+| Levadura (*Saccharomyces cerevisiae*) | P00044 |
+
 ## Requisitos
 
 Instala las dependencias de Python:
@@ -18,7 +33,7 @@ Instala las dependencias de Python:
 python -m pip install -r requirements.txt
 ```
 
-Se usan Biopython, SciPy, Matplotlib, pandas y python-dotenv.
+Se usan Biopython, SciPy, Matplotlib, pandas, python-dotenv y Jupyter.
 
 ## Instalar y configurar MUSCLE 5.3
 
